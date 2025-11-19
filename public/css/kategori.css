@@ -1,0 +1,39 @@
+/* Style umum badge kategori */
+.badge-kategori {
+    padding: 5px 12px;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* Warna kategori persis seperti permintaan */
+.novel {
+    background: linear-gradient(135deg, #ff7b7b, #ffb199);
+}
+
+.pendidikan {
+    background: linear-gradient(135deg, #4dabf7, #74c0fc);
+}
+
+.agama {
+    background: linear-gradient(135deg, #51cf66, #69db7c);
+}
+
+.anak-anak {
+    background: linear-gradient(135deg, #ffd43b, #ffe066);
+    color: #333; /* tetap sesuai */
+}
+
+.bahasa {
+    background: linear-gradient(135deg, #845ef7, #9775fa);
+}
+
+.kesehatan {
+    background: linear-gradient(135deg, #ff922b, #ffc078);
+}
+
+.keterampilan {
+    background: linear-gradient(135deg, #20c997, #38d9a9);
+}

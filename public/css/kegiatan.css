@@ -1,0 +1,48 @@
+ /* Heading */
+    h2 {
+      text-align: center;
+      font-weight: 600;
+      color: #004aad;
+      margin-top: 40px;
+      margin-bottom: 30px;
+    }
+
+    /* Card Kegiatan */
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin: 30px;
+    }
+
+    .kegiatan-card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      transition: all 0.3s ease;
+      text-align: left;
+    }
+
+    .kegiatan-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    .kegiatan-card h5 {
+      font-weight: 600;
+      color: #004aad;
+      margin-bottom: 10px;
+    }
+
+    .kegiatan-card p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    @media (max-width: 768px) {
+      .kegiatan-card {
+        padding: 15px;
+      }
+    }
